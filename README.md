@@ -4,7 +4,7 @@
 
 ### Java Backend Developer | Java • SQL • Problem Solving
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Java+Backend+Developer;Building+Data-Driven+Applications;Machine+Learning+%26+NLP;Always+Learning+and+Building" alt="Java Backend Developer, data-driven applications, machine learning and NLP" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Python++Developer;Building+Data-Driven+Applications;Machine+Learning+%26+NLP;Always+Learning+and+Building" alt="Python Developer, data-driven applications, machine learning and NLP" />
 
 <p>
   <a href="https://www.linkedin.com/in/karthik-puttamraju">
@@ -31,7 +31,7 @@ I'm currently focusing my career development on Java backend engineering, streng
 - 🎓 **Education:** B.Tech, Artificial Intelligence and Machine Learning
 - ☕ **Programming:** Java and Python
 - 🗄️ **Databases:** MySQL and MongoDB
-- 🤖 **Project highlight:** Fake News Detection using NLP — 91.36% reported accuracy
+- 🤖 **Project highlight:** Fake News Detection using NLP — 91.36% reported accuracy,AI interviewer app
 - 🌱 **Interests:** Backend development, data-driven applications and machine learning
 
 ## 🛠️ Tech Stack
